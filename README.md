@@ -1,2 +1,7 @@
 # RobRun-Dumper
-A simple dumper for RobRun dumps Offsets/Rva's.
+
+A dumper for RobRun.
+
+## About
+
+This project is made to dump RobRun and retrive the offsets - yum yum :D
